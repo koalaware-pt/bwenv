@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# bwenv writes this next to the Bitwarden CLI's data.json while it unlocks
+*.bwenv-tmp
+
+# Local environment and secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
